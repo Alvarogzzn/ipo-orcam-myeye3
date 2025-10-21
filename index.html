@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OrCam MyEye 3 — Dispositivo de Interacción Persona‑Ordenador</title>
+  <meta name="description" content="Qué es OrCam MyEye 3, cómo funciona, beneficios para la accesibilidad, relación con IPO, evolución histórica y enlaces."/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>OrCam MyEye 3</h1>
+        <p class="subtitle">Asistencia visual con IA — lectura, reconocimiento y autonomía diaria</p>
+      </div>
+      <nav aria-label="Secciones">
+        <ul class="menu">
+          <li><a href="#que-es">¿Qué es?</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#funciona">¿Cómo funciona?</a></li>
+          <li><a href="#ipo">Relación con la IPO</a></li>
+          <li><a href="#evolucion">Evolución</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#enlaces">Referencias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" role="main">
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Un lector inteligente que “ve por ti”</h2>
+          <p>El <strong>OrCam MyEye 3</strong> es un módulo que se acopla magnéticamente a unas gafas.
+             Con cámara, micrófono e <abbr title="Inteligencia Artificial">IA</abbr>, puede <strong>leer cualquier texto</strong>
+             impreso o digital, <strong>reconocer rostros</strong> e <strong>identificar objetos y productos</strong> en tiempo real,
+             comunicándolo mediante voz. Es una interfaz <em>manos libres</em> pensada para personas ciegas o con baja visión.</p>
+          <ul class="pill-list">
+            <li>OCR y lectura en voz</li><li>Reconocimiento de rostros</li><li>Identificación de objetos</li><li>Gestos y voz</li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <!-- Foto diferente para la sección ¿Qué es...? (estable, CC de Wikimedia) -->
+          <img src="https://www.orcam.com/media/EyeGlasses.NOA%201.png" alt="Módulo OrCam acoplado a una montura de gafas" referrerpolicy="no-referrer">
+          <figcaption>Ejemplo de módulo OrCam en gafas.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container content">
+      <section id="que-es" class="card">
+        <h2>¿Qué es OrCam MyEye 3?</h2>
+        <p><strong>MyEye 3</strong> es la evolución más reciente de la línea MyEye. Mantiene la idea clave —que la cámara “interprete” el mundo por el usuario— y la lleva más lejos con
+          <strong>IA conversacional</strong> para consultas contextuales (por ejemplo, “léeme solo los precios”), <strong>latencia muy baja</strong> y
+          <strong>uso sin conexión</strong> para funciones críticas de lectura. El resultado es una experiencia continua: mirar, señalar y escuchar
+          sin tener que manipular el teléfono.</p>
+        <p>Al tratarse de un <em>wearable</em>, libera las manos y permite interactuar con el entorno sin desviar la atención. La salida auditiva puede ser por altavoz o auriculares,
+           favoreciendo la privacidad y el uso en público.</p>
+      </section>
+
+      <section id="beneficios" class="card">
+        <h2>Beneficios</h2>
+        <div class="benefit-grid">
+          <article>
+            <h3>Acceso inmediato a la información</h3>
+            <p>Lectura de libros, apuntes, menús, señalética o pantallas. El sistema detecta automáticamente bloques de texto y comienza a leerlos en segundos.</p>
+          </article>
+          <article>
+            <h3>Autonomía cotidiana</h3>
+            <p>Reconoce billetes y productos, anuncia la hora, detecta colores y ayuda en tareas de compra, estudio o trabajo.</p>
+          </article>
+          <article>
+            <h3>Interacción natural y multimodal</h3>
+            <p>Combina gestos (apuntar con el dedo, orientar la cabeza), comandos de voz y contexto visual: menos pasos, menos fricción.</p>
+          </article>
+          <article>
+            <h3>Privacidad y disponibilidad</h3>
+            <p>Mucha funcionalidad funciona de forma local (OCR y lectura), reduciendo dependencia de la nube y garantizando disponibilidad sin cobertura.</p>
+          </article>
+          <article>
+            <h3>Diseño discreto y portable</h3>
+            <p>El módulo es ligero y se acopla a la mayoría de monturas. Permite sesiones largas con carga rápida entre usos.</p>
+          </article>
+          <article>
+            <h3>Aprendizaje y personalización</h3>
+            <p>Permite “aprender” caras habituales u objetos usados a menudo, para dar respuestas más útiles en contextos repetitivos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="funciona" class="card">
+        <h2>¿Cómo funciona?</h2>
+        <div class="grid-2">
+          <div>
+            <h3>Pila tecnológica</h3>
+            <ul>
+              <li><strong>Visión por computador</strong> para detectar texto, rostros y objetos.</li>
+              <li><strong>OCR on‑device</strong> que convierte texto en voz con síntesis TTS.</li>
+              <li><strong>IA conversacional</strong> para filtrar contenido (“léeme sólo los totales”).</li>
+              <li><strong>Fusión de entradas</strong>: cámara + micrófono + gestos + orientación.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Entrada/Salida</h3>
+            <p><strong>Entrada:</strong> cámara y micrófono; gestos del usuario.<br>
+               <strong>Salida:</strong> audio por altavoz o auriculares (privado).</p>
+            <h3>Casos de uso</h3>
+            <p>Estudio (apuntes y pizarras), compra en supermercado, reuniones (identificar quién habla), desplazamientos por campus, lectura de documentos impresos o en pantalla.</p>
+          </div>
+        </div>
+        <div class="callout">
+          <p><strong>Limitaciones reales:</strong> como cualquier sistema de visión, la iluminación, el encuadre y la calidad del texto influyen en la precisión; para texto manuscrito complejo el rendimiento es menor.</p>
+        </div>
+      </section>
+
+      <section id="ipo" class="card">
+        <h2>Relación con la Interacción Persona‑Ordenador (IPO)</h2>
+        <ul class="checklist">
+          <li><strong>Accesibilidad como requisito de diseño</strong>: ofrece canales alternativos de entrada/salida (voz y audio) frente a la interfaz predominantemente visual.</li>
+          <li><strong>Interacción contextual</strong>: reduce carga de memoria y navegación al interpretar el entorno del usuario.</li>
+          <li><strong>Diseño centrado en la persona</strong>: personaliza caras/objetos y se adapta a hábitos.</li>
+          <li><strong>Interfaces conversacionales</strong>: del GUI al <em>VUI</em> (Voice User Interface) con control gestual complementario.</li>
+        </ul>
+      </section>
+
+      <section id="evolucion" class="card">
+        <h2>Evolución histórica: ¿qué sustituye y cómo mejora?</h2>
+        <div class="timeline">
+          <article>
+            <h3>1976 — Máquina lectora de Kurzweil</h3>
+            <p>Convierte texto impreso en habla mediante escáner plano y ordenador dedicado. Punto de partida del OCR asistivo.</p>
+          </article>
+          <article>
+            <h3>1989–2006 — Lectores portables</h3>
+            <p>Equipos “transportables” y, más tarde, cámaras + OCR (NFB‑Reader). Aún requerían sostener el dispositivo y disparar la captura.</p>
+          </article>
+          <article>
+            <h3>2013–2020 — Primeros OrCam MyEye</h3>
+            <p>Se miniaturiza el hardware y se integra en las gafas: lectura al instante y reconocimiento básico de rostros y productos.</p>
+          </article>
+          <article>
+            <h3>Hoy — OrCam MyEye 3</h3>
+            <p>Integra IA conversacional, respuestas contextuales y mejor ergonomía. Del “foto‑escáner” al <strong>asistente manos libres</strong> que interpreta la escena en tiempo real.</p>
+          </article>
+        </div>
+
+        <div class="compare card-nested">
+          <h3>De antes a ahora</h3>
+          <table>
+            <thead>
+              <tr><th>Antes</th><th>Ahora (MyEye 3)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Escáner + PC; proceso por lotes</td><td>Módulo en gafas; lectura instantánea</td></tr>
+              <tr><td>Sólo texto</td><td>Texto + rostros + objetos + colores</td></tr>
+              <tr><td>Interacción manual</td><td>Gestos + voz + contexto</td></tr>
+              <tr><td>Voluminoso y poco móvil</td><td>Ultraportátil, discreto</td></tr>
+              <tr><td>Sin filtro semántico</td><td>Consultas inteligentes (“léeme los precios”)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      
+<section id="galeria" class="card">
+  <h2>Galería</h2>
+  <div class="gallery">
+    <figure>
+      <img src="https://www.orcam.com/media/Group%202892%201-1.webp" alt="Persona con auriculares escuchando lectura asistida" referrerpolicy="no-referrer">
+      <figcaption>Interacción auditiva (conceptual).</figcaption>
+    </figure>
+    <figure>
+      <img src="https://img.youtube.com/vi/xyrNI6tYv6U/0.jpg" alt="Módulo OrCam acoplado a montura" referrerpolicy="no-referrer">
+      <figcaption>Dispositivo en montura.</figcaption>
+    </figure>
+  </div>
+  <div class="video-embed" style="margin-top:12px">
+    <iframe width="100%" height="420"
+            src="https://www.youtube.com/embed/uzhho7hwGD4"
+            title="Vídeo sobre OrCam MyEye 3" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+  </div>
+  <p class="note">Imágenes: Unsplash (uso libre) y Wikimedia Commons (CC BY‑SA). Vídeo alojado en YouTube.</p>
+</section>
+
+
+      <section id="enlaces" class="card">
+        <h2>Referencias y ampliación</h2>
+        <ul class="links">
+          <li><a href="https://www.orcam.com/en-us/orcam-myeye-3-pro" target="_blank" rel="noopener">OrCam MyEye 3 Pro — página oficial</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/Category:OrCam" target="_blank" rel="noopener">Imágenes de OrCam en Wikimedia Commons</a></li>
+          <li><a href="https://www.wired.com/2006/06/the-blind-reade" target="_blank" rel="noopener">Wired (2006): Kurzweil–NFB Reader</a></li>
+          <li><a href="https://www.afb.org/aw/4/2/14857" target="_blank" rel="noopener">AFB: Historia de máquinas lectoras</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/OrCam_device" target="_blank" rel="noopener">Artículo general sobre OrCam (contexto e historia)</a></li>
+        </ul>
+
+        <h3>Autor y entrega</h3>
+        <p><strong>Autor/a:</strong> Álvaro García Garzón</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Trabajo académico — Interacción Persona‑Ordenador • Estilos accesibles (alto contraste, navegación por teclado).</p>
+    </div>
+  </footer>
+</body>
+</html>
